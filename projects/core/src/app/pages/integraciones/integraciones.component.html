@@ -1,0 +1,15 @@
+<div class="flex flex-wrap items-start justify-between gap-3 mb-6">
+  <app-page-breadcrumb pageTitle="Integraciones" [homeLink]="'/app/contactos'" />
+  <button
+    type="button"
+    class="text-theme-sm font-medium text-gray-600 hover:text-gray-800 dark:text-gray-400 dark:hover:text-white/90"
+    (click)="logout()"
+  >
+    Salir
+  </button>
+</div>
+
+<app-component-card
+  title="Integraciones"
+  desc="Contenido de la sección Integraciones. Conecta APIs externas, webhooks y configuración usando el mismo sistema de diseño."
+/>
